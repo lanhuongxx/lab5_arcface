@@ -1,0 +1,22 @@
+{
+  "model": "ArcFace",
+  "threshold": 0.2584299728036344,
+  "pairs_total": 6000,
+  "pairs_scored": 4761,
+  "pairs_failed": 1239,
+  "tp": 2246,
+  "tn": 2317,
+  "fp": 77,
+  "fn": 121,
+  "accuracy_scored": 0.9584120982986768,
+  "end_to_end_success_rate": 0.7605,
+  "precision": 0.9668532070598365,
+  "recall_tpr": 0.948880439374736,
+  "f1": 0.9577825159914712,
+  "far_fpr": 0.03216374269005848,
+  "frr_fnr": 0.05111956062526405,
+  "protocol": "LFW 10-fold: calibration on 9 folds, evaluation on held-out fold",
+  "cv_threshold_min": 0.2423500771935322,
+  "cv_threshold_max": 0.26637750034387864,
+  "cv_threshold_mean": 0.2584299728036344
+}

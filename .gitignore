@@ -1,0 +1,24 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Dataset và ảnh cá nhân
+data/lfw/
+data/reference/
+
+# Model weights
+*.h5
+*.pt
+*.pth
+*.onnx
+*.keras
+*.ckpt
+
+# Cấu hình máy cá nhân
+.env
+.vscode/
+.idea/
